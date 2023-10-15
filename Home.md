@@ -8,7 +8,7 @@ Confused? Don’t worry about it. **Doesn’t matter for using the bot anyway.**
 
 ## Usage Agreement
 
-By using these bots, you agree to the rules stated below. Failure to respecting these rules will result in a kick from the server.
+By using these bots, you agree to the rules stated below. Failing to respect these rules will result in a kick from the server.
 
 
 1. **The Discord is not exclusively for the bot.**

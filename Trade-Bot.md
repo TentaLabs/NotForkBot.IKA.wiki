@@ -94,3 +94,7 @@ The bot can also be used to trade for items. This works with any item that can n
 
 
 # Fix OT
+`!fixot/!fix/!f`
+Will add a user to the FixOT queue. The bot will attempt to fix a legal Pokémon's OT name and nickname if an advert (such as a bit.ly link) was detected. 
+
+If an illegal Pokémon was detected, it will instead attempt to regenerate a legalized one. Some attributes may change in this case. To successfully trade, offer a Pokémon and confirm the trade, just like with LinkTrade.

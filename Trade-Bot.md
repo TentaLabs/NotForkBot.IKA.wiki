@@ -87,12 +87,12 @@ Most Dittos you need can be found using the chart below. Copy and paste the Full
 ***
 
 
-# Trade Bot
+# Item Bot
 The bot can also be used to trade for items. This works with any item that can normally be held/traded by a Pokemon.
 
 **Example:** `!trade Rare Candy`
 
-
+The bot will send over a helpful delivery Pokemon holding the requested item via a standard trade. 
 
 ***
 

@@ -1,5 +1,3 @@
-# Usage Agreement
-
 By using these bots, you agree to the rules stated below. Failure to respecting these rules will result in a kick from the server.
 
 

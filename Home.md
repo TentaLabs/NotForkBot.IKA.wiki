@@ -1,3 +1,4 @@
+## Overview
 Welcome to the NotForkBot.IKA wiki!
 
 Marina’s SysBot is a fork of [NotForkBot](https://github.com/zyro670/NotForkBot.NET), which is a fork of [ForkBot](https://github.com/Koi-3088/ForkBot.NET), which is, ironically enough, a fork of [SysBot](https://github.com/kwsch/SysBot.NET). 
@@ -27,3 +28,16 @@ By using these bots, you agree to the rules stated below. Failure to respecting 
 
 5. **Don’t be a pest.**
     Sometimes, there may be issues. Asking for help is okay, but if are rude or annoying about it, you’ll be asked to leave. Most questions can be answered by reading this guide, so be sure to read through it before asking for help.
+
+## Bot Status
+
+Please do not ping Marina to turn on the bots if they are all offline. 
+
+
+🟢 ONLINE
+
+🟡 ONLINE - Patch issues
+
+🔴 OFFLINE
+
+Yellow indication means that the bot works, but may have issues due to a recent patch. It usually takes about a week after a patch to figure out what is broken, and what needs fixing. Don’t expect perfect results during this time, and it may be best to wait until the bot is fully-updated.

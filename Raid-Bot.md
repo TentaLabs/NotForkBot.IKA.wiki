@@ -4,9 +4,9 @@ Auto-hosts Shiny Tera Raids from a selected list of seeds. Seeds are pre-determi
 
 Usually, the bot is in one of two modes:
 
-| **1★-5★ Shiny XXXS/XXXL** | - An assortment of Shiny Pokemon that are really tiny or really big. <br>- Be sure to talk to the lady at the fountain in Mesagoza to get a special Mark for your Pokemon after catching! |
-| ------------------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| **4★-6★ Shiny 6IV**       | - Shiny Pokemon with perfect stats (31 in each IV)<br>- Don’t underestimate the 5★ and up Pokemon, they pack a punch!<br>- 1★-3★ and lower raids can’t produce 6IV shiny Pokemon          |
+**1★-5★ Shiny XXXS/XXXL**<br>- An assortment of Shiny Pokemon that are really tiny or really big. <br>- Be sure to talk to the lady at the fountain in Mesagoza to get a special Mark for your Pokemon after catching! |
+
+**4★-6★ Shiny 6IV**<br>- Shiny Pokemon with perfect stats (31 in each IV)<br>- Don’t underestimate the 5★ and up Pokemon, they pack a punch!<br>- 1★-3★ and lower raids can’t produce 6IV shiny Pokemon          |
 
 ## Available Shiny Raids
 

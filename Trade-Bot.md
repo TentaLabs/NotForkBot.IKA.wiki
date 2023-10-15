@@ -26,7 +26,9 @@ If you want something more specific, you can post a `!trade` command with a [Pok
     - Shadow Ball
 
 
+
 ***
+
 
 
 # Ditto Bot
@@ -81,6 +83,7 @@ Most Dittos you need can be found using the chart below. Copy and paste the Full
 | Timid 5IV (0 Attack)            | Speed        | Attack       | `!ditto ATK Japanese Timid`    |
 
 
+
 ***
 
 
@@ -90,7 +93,9 @@ The bot can also be used to trade for items. This works with any item that can n
 **Example:** `!trade Rare Candy`
 
 
+
 ***
+
 
 
 # Fix OT

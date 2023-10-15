@@ -79,3 +79,18 @@ Most Dittos you need can be found using the chart below. Copy and paste the Full
 | Sassy 5IV (0 Speed)             | Sp. Def      | Speed        | `!ditto SPE Japanese Sassy`    |
 | Timid 6IV                       | Speed        | Attack       | `!ditto 6IV Japanese Timid`    |
 | Timid 5IV (0 Attack)            | Speed        | Attack       | `!ditto ATK Japanese Timid`    |
+
+
+***
+
+
+# Trade Bot
+The bot can also be used to trade for items. This works with any item that can normally be held/traded by a Pokemon.
+
+**Example:** `!trade Rare Candy`
+
+
+***
+
+
+# Fix OT

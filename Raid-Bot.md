@@ -1,5 +1,5 @@
 ## Overview
-Auto-hosts raids from a selected list of seeds. Seeds are pre-determined and cycle through a list. Raids are broadcasted to Discord in #sv-raid-bot, so check there for new raid codes. The bot will wait 90 seconds before starting a raid, 
+Auto-hosts Shiny Tera Raids from a selected list of seeds. Seeds are pre-determined and cycle through a list. Raids are broadcasted to Discord in #sv-raid-bot, so check there for new raid codes. The bot will wait 90 seconds before starting a raid, 
 
 
 Usually, the bot is in one of two modes:

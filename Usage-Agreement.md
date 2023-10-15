@@ -1,0 +1,22 @@
+# Usage Agreement
+
+By using these bots, you agree to the rules stated below. Failure to respecting these rules will result in a kick from the server.
+
+
+1. **The Discord is not exclusively for the bot.**
+    It is a community server, and if your use of the bot disrupts that, you will be asked to leave. Do not use general chat for bot-related questions or support.
+    
+2. **The bot will NOT generate Pokemon that aren't legal**.
+    This is for your own protection, and I will not disable legality checks. Do not ask for me to adjust legality settings.
+
+
+3. **You accept all responsibility for your own usage of the bot.**
+    You 99.99% will NOT get banned for using this, just don't be stupid with it. The only real risk is my Switch getting banned, but trading with this bot isn't gonna get you in trouble.
+
+
+4. **This bot is mainly intended for our community.** 
+    Please do not invite people to the server just to use the bot.
+
+
+5. **Don’t be a pest.**
+    Sometimes, there may be issues. Asking for help is okay, but if are rude or annoying about it, you’ll be asked to leave. Most questions can be answered by reading this guide, so be sure to read through it before asking for help.

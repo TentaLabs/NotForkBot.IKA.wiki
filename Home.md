@@ -61,3 +61,6 @@ To differentiate between Pokemon obtained through this bot, it’s helpful to un
 
 
 > You should never present yourself as offering a **legal and legit** Pokemon if said Pokemon was **acquired through any kind of bot** (TradeBot, RaidBot). You should never, ever try to trade anyone a Pokemon that is not legal. If you somehow come across a Pokemon that isn’t legal, you should release it.
+
+## Discord Server
+Need help? Visit the [Discord server](https://discord.gg/marinatentacles).<br><br>**Please use the appropriate channels for support** (see #tradebot-questions).<br><br>_Failure to use the appropriate support channels will get you laughed at, and kicked from the server._

@@ -23,7 +23,7 @@ By using these bots, you agree to the rules stated below. Failing to respect the
 
 
 4. **This bot is mainly intended for our community.** 
-    Please do not invite people to the server just to use the bot.
+    Please do not invite people to the server just to use the bot. If you *are* just here for the bot, please be respectful.
 
 
 5. **Don’t be a pest.**

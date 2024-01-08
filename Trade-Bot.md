@@ -31,7 +31,7 @@ If you want something more specific, you can post a `!trade` command with a [Pok
 
 
 
-## Ditto Bot
+## Ditto Bot (⚠️ Currently Broken)
 Need a Ditto so you can breed your Pokemon legitimately? This bot's got you covered!
 
 `!dittotrade/!ditto/!dt <stat modifiers> <language> <nature>`
@@ -87,7 +87,7 @@ Most Dittos you need can be found using the chart below. Copy and paste the Full
 ***
 
 
-## Item Bot
+## Item Bot (⚠️ Currently Broken)
 The bot can also be used to trade for items. This works with any item that can normally be held/traded by a Pokemon.
 
 **Example:** `!itemtrade Rare Candy`
@@ -98,7 +98,7 @@ The bot will send over a helpful delivery Pokemon holding the requested item via
 
 
 
-## Fix OT
+## Fix OT (⚠️ Currently Broken)
 `!fixot/!fix/!f`
 Will add a user to the FixOT queue. The bot will attempt to fix a legal Pokémon's OT name and nickname if an advert (such as a bit.ly link) was detected. 
 

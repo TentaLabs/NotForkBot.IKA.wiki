@@ -31,7 +31,7 @@ If you want something more specific, you can post a `!trade` command with a [Pok
 
 
 
-## Ditto Bot (⚠️ Currently Broken)
+## Ditto Bot
 Need a Ditto so you can breed your Pokemon legitimately? This bot's got you covered!
 
 `!dittotrade/!ditto/!dt <stat modifiers> <language> <nature>`
@@ -87,7 +87,7 @@ Most Dittos you need can be found using the chart below. Copy and paste the Full
 ***
 
 
-## Item Bot (⚠️ Currently Broken)
+## Item Bot
 The bot can also be used to trade for items. This works with any item that can normally be held/traded by a Pokemon.
 
 **Example:** `!itemtrade Rare Candy`
@@ -98,7 +98,7 @@ The bot will send over a helpful delivery Pokemon holding the requested item via
 
 
 
-## Fix OT (⚠️ Currently Broken)
+## Fix OT
 `!fixot/!fix/!f`
 Will add a user to the FixOT queue. The bot will attempt to fix a legal Pokémon's OT name and nickname if an advert (such as a bit.ly link) was detected. 
 
@@ -108,12 +108,12 @@ If an illegal Pokémon was detected, it will instead attempt to regenerate a leg
 ***
 
 
-## Back Up Your Pokemon
+## Dump
+`!dump`
 If you want to use the bot to make a backup of your Pokemon (in case you lose your save data or console) it's SUPER easy to do so! 
 
-1. Initiate a trade with the bot (!trade Pikachu if you just need something easy)
-1. Trade the bot a Pokemon you wish to back up, and the bot will send you a .PK9 of your Pokemon.
-1. Save this file in a safe location, like Dropbox or Google Drive
-1. Send the Pokemon back to yourself using !trade and attach the .PK9 you were sent, to send the Pokemon back to your game.
+1. Initiate a dump trade with the bot with `!dump`
+2. Offer any Pokemon you'd like to dump. You do not have to commit to the trade, just "show" the Pokemon to the bot.
+3. The bot will DM you Pokemon details and a .pk9 file of any Pokemon you show it.
 
-You can also do this to check a Pokemon's legality. If the bot gives you an error when trading back a Pokemon, that Pokemon is hacked. PKHeX can usually figure out what's wrong with it. 
+You can also do this to check a Pokemon's legality.

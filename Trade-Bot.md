@@ -25,6 +25,8 @@ If you want something more specific, you can post a `!trade` command with a [Pok
     - Wish
     - Shadow Ball
 
+If you want an egg, simply request a Pokemon with the nickname "Egg": 
+`!trade Charmander (Egg) Shiny: Yes `
 
 
 ***
